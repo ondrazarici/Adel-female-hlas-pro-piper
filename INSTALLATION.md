@@ -1,26 +1,26 @@
-# Adél — installation and first test
+# Adél — instalace a první test
 
-This guide explains how to run the purchased Adél voice model with the current Piper TTS Python package on Linux or Windows.
+Tento návod popisuje, jak spustit zakoupený hlasový model Adél pomocí balíčku Piper TTS pro Python v Linuxu nebo Windows.
 
-Adél is supplied as two matching files:
+Balíček Adél obsahuje dva soubory, které patří k sobě:
 
-- **Adel.onnx** — the voice model
-- **Adel.onnx.json** — the model configuration
+- **Adel.onnx** — samotný hlasový model
+- **Adel.onnx.json** — konfigurace hlasového modelu
 
-Keep both files in the same folder. The configuration filename must remain exactly **Adel.onnx.json**.
+Oba soubory ponechte ve stejné složce. Název konfiguračního souboru musí zůstat přesně **Adel.onnx.json**.
 
-## 1. Extract the purchased ZIP
+## 1. Rozbalení zakoupeného ZIP archivu
 
-Extract the ZIP you received from Ko-fi into a folder you can find easily, for example:
+ZIP archiv stažený z Ko-fi rozbalte do složky, kterou snadno najdete. Například:
 
 - Linux: `~/voices/adel/`
 - Windows: `C:\voices\adel\`
 
-For the commercial package, keep the included licence document with your purchase records. The licence governs the permitted use of generated audio and the model files.
+U firemního balíčku si společně se soubory uschovejte také dodaný licenční dokument. Ten určuje, jak smíte používat vytvořené nahrávky a samotný model.
 
-## 2. Install Piper on Linux
+## 2. Instalace Piperu v Linuxu
 
-Open a terminal and run:
+Otevřete terminál a spusťte:
 
 ```bash
 python3 -m venv .venv
@@ -29,11 +29,11 @@ python -m pip install --upgrade pip
 python -m pip install piper-tts
 ```
 
-Change to the folder containing the two Adél files, or use their full paths in the command below.
+Poté přejděte do složky, ve které máte oba soubory Adél, nebo v následujících příkazech použijte jejich úplné cesty.
 
-## 3. Install Piper on Windows
+## 3. Instalace Piperu ve Windows
 
-Open PowerShell in a working folder and run:
+Otevřete PowerShell v pracovní složce a spusťte:
 
 ```powershell
 py -m venv .venv
@@ -41,11 +41,11 @@ py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install piper-tts
 ```
 
-You can run Piper through the virtual environment's Python executable without activating the environment.
+Piper můžete spouštět přímo přes Python z virtuálního prostředí. Není nutné prostředí samostatně aktivovat.
 
-## 4. Generate a test WAV
+## 4. Vytvoření testovací WAV nahrávky
 
-Run the command from the folder containing the Adél model files.
+Příkazy spusťte ze složky, ve které se nacházejí soubory modelu Adél.
 
 ### Linux
 
@@ -63,40 +63,42 @@ python -m piper \
 .\.venv\Scripts\python.exe -m piper -m .\Adel.onnx -c .\Adel.onnx.json -f .\Adel-test.wav -- "Dobrý den, tohle je test českého hlasu Adél."
 ```
 
-The command creates **Adel-test.wav** in the current folder. Open the WAV file in your audio player to listen to the result.
+V aktuální složce se vytvoří soubor **Adel-test.wav**. Otevřete jej ve svém přehrávači zvuku a poslechněte si výsledek.
 
-## 5. Troubleshooting
+## 5. Řešení běžných potíží
 
-**Piper cannot find the model**
+**Piper nemůže najít model**
 
-Check that the command points to the exact location of Adel.onnx. Use an absolute path if needed.
+Zkontrolujte, zda příkaz odkazuje na správné umístění souboru `Adel.onnx`. V případě potřeby použijte úplnou cestu k souboru.
 
-**Piper cannot find or read the configuration**
+**Piper nemůže najít nebo načíst konfiguraci**
 
-Keep Adel.onnx.json beside Adel.onnx, preserve the filename, and pass it with the -c option.
+Soubor `Adel.onnx.json` musí být ve stejné složce jako `Adel.onnx`. Zachovejte jeho přesný název a předejte jej pomocí parametru `-c`.
 
-**The command says that the Piper module is missing**
+**Příkaz hlásí, že modul Piper není dostupný**
 
-Make sure you are using the Python interpreter from the environment where you installed the package:
+Ověřte, že používáte Python z toho virtuálního prostředí, do kterého jste Piper instalovali:
 
-- Linux: activate the environment with source .venv/bin/activate.
-- Windows: call .\.venv\Scripts\python.exe -m piper.
+- Linux: aktivujte prostředí příkazem `source .venv/bin/activate`.
+- Windows: použijte `.\.venv\Scripts\python.exe -m piper`.
 
-**The WAV plays, but pronunciation or rhythm differs from the preview**
+**WAV soubor se přehraje, ale výslovnost nebo rytmus se liší od ukázky**
 
-Text normalization, punctuation, unusual names and synthesis settings can affect the result. Try a short, clearly punctuated Czech sentence first.
+Výsledek může ovlivnit úprava textu, interpunkce, neobvyklá jména i nastavení syntézy. Pro první test použijte krátkou a jasně formulovanou českou větu.
 
-## 6. Home Assistant and other integrations
+## 6. Home Assistant a další integrace
 
-This guide tests the model directly with Piper. Home Assistant installations normally run Piper through a compatible Wyoming/Piper service or add-on. Copy both model files into the voice directory used by that Piper service, then follow the setup instructions for the specific add-on or service you use. The exact directory and restart procedure depend on your installation.
+Tento návod ověřuje model přímo pomocí Piperu. Home Assistant obvykle spouští Piper prostřednictvím kompatibilní služby nebo doplňku Wyoming/Piper.
 
-## Compatibility and licence
+Oba soubory modelu zkopírujte do adresáře s hlasy, který používá vaše instalace Piperu. Poté postupujte podle návodu konkrétního doplňku nebo služby. Přesná cesta i postup restartu se liší podle způsobu instalace.
 
-The guide uses the standard piper-tts Python package and a local ONNX model. You do not need a cloud TTS account for this local command-line test.
+## Kompatibilita a licence
 
-Your licence governs how you may use generated recordings. It does not permit resale, rental, sharing or public redistribution of the Adél model files. Refer to the licence document supplied with your purchase.
+Návod používá balíček `piper-tts` pro Python a lokální model ONNX. Pro tento test z příkazové řádky nepotřebujete cloudový TTS účet.
 
-## Official Piper references
+Licence určuje, jak smíte používat vytvořené nahrávky. Bez příslušného oprávnění nesmíte soubory modelu Adél dále prodávat, pronajímat, sdílet ani veřejně distribuovat. Podrobnosti najdete v licenčním dokumentu dodaném s nákupem.
 
-- [Piper command-line documentation](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)
-- [Piper Python API documentation](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md)
+## Oficiální dokumentace Piper TTS
+
+- [Dokumentace příkazového řádku Piperu](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)
+- [Dokumentace Python API Piperu](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md)
