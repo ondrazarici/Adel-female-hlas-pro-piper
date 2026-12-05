@@ -34,7 +34,7 @@ The product page contains the audio preview, current licence options and the pur
 
 | Licence | Current price | Permitted use |
 |---|---:|---|
-| Personal | **$19.60** | One person's non-commercial projects |
+| Personal | **from $16.50 (minimum)** | One person's non-commercial projects |
 | Commercial business | **$170 one-time** | Commercial use of generated audio under the commercial licence |
 
 The commercial licence is worldwide and perpetual for the permitted use of generated recordings. It does **not** transfer ownership of the model and does not permit resale, rental, sharing or public redistribution of the model files. The full licence document supplied with the purchase takes precedence over this short summary.
@@ -81,7 +81,7 @@ Model vznikl na základě hlasových nahrávek ve spolupráci s dabérkou Adélo
 
 **[Poslech ukázky, aktuální ceny a nákup licence na Ko-fi](https://ko-fi.com/s/b9900e71fa)**
 
-- **Osobní licence — 19,60 USD:** pro nekomerční projekty jedné osoby.
+- **Osobní licence — od 16,50 USD (minimum):** pro nekomerční projekty jedné osoby.
 - **Firemní komerční licence — 170 USD jednorázově:** celosvětové a trvalé komerční využití vytvořených nahrávek v rozsahu plné licence.
 
 Komerční licence nepovoluje další prodej, pronájem, sdílení ani veřejné šíření samotných souborů modelu. Rozhodující jsou úplné licenční podmínky dodané s nákupem.
