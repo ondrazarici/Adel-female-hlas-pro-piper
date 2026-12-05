@@ -32,7 +32,7 @@ Na produktové stránce najdete zvukovou ukázku, aktuální varianty licencí a
 
 | Licence | Minimální cena | Určení |
 |---|---:|---|
-| Osobní | **16,50 USD** | Nekomercialní projekty jedné fyzické osoby |
+| Osobní | **16,50 USD** | Nekomerční projekty jedné fyzické osoby |
 | Firemní komerční | **170 USD jednorázově** | Komerční využití vytvořených hlasových nahrávek v rozsahu plné licence |
 
 Firemní licence umožňuje celosvětové a trvalé komerční využití vytvořených nahrávek v rozsahu licenčního dokumentu. Nepřevádí vlastnictví hlasového modelu a nedovoluje další prodej, pronájem, sdílení ani veřejnou distribuci souborů modelu. Rozhodující je úplná licence dodaná s nákupem.
