@@ -41,6 +41,10 @@ The commercial licence is worldwide and perpetual for the permitted use of gener
 
 Prices are shown in USD on the Ko-fi product page. Check that page for the current terms before purchasing.
 
+## Installation
+
+A quick-start guide for Linux and Windows explains how to install Piper, load both Adél files and generate a test WAV: **[Read the Adél installation guide](INSTALLATION.md)**.
+
 ## Technical details
 
 | Parameter | Value |
